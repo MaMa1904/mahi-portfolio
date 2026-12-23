@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0a1633">
+  <title>Mahi Priya Boppudi | Cloud & DevOps Engineer</title>
+  <meta name="description" content="Portfolio of Mahi Priya Boppudi, focused on Cloud Engineering, AWS and DevOps.">
+
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <!-- Cloud and DevOps background -->
+  <div class="bg-art" aria-hidden="true">
+    <svg class="cloud c1" viewBox="0 0 200 100"><path d="M50 85C25 85 15 65 30 52C25 30 55 22 70 35C78 15 112 12 122 35C145 28 168 45 158 65C175 70 172 85 150 85Z"/></svg>
+    <svg class="cloud c2" viewBox="0 0 200 100"><path d="M50 85C25 85 15 65 30 52C25 30 55 22 70 35C78 15 112 12 122 35C145 28 168 45 158 65C175 70 172 85 150 85Z"/></svg>
+    <svg class="cloud c3" viewBox="0 0 200 100"><path d="M50 85C25 85 15 65 30 52C25 30 55 22 70 35C78 15 112 12 122 35C145 28 168 45 158 65C175 70 172 85 150 85Z"/></svg>
+    <svg class="pat" width="100%" height="100%">
+      <defs>
+        <pattern id="devops" width="520" height="460" patternUnits="userSpaceOnUse">
+          <g class="ln">
+            <path transform="translate(36 36) scale(1.3)" d="M14 40a10 10 0 0 1 2-19 14 14 0 0 1 27 3 8 8 0 0 1 0 16z"/>
+            <g transform="translate(230 30)"><rect width="46" height="14" rx="3"/><rect y="19" width="46" height="14" rx="3"/><rect y="38" width="46" height="14" rx="3"/><circle cx="8" cy="7" r="1.6"/><circle cx="8" cy="26" r="1.6"/><circle cx="8" cy="45" r="1.6"/><path d="M26 7h14M26 26h14M26 45h14"/></g>
+            <path transform="translate(400 34)" d="M20 2L38 12V32L20 42L2 32V12ZM2 12L20 22L38 12M20 22V42"/>
+            <g transform="translate(86 160)"><circle cx="8" cy="8" r="4"/><circle cx="8" cy="42" r="4"/><circle cx="32" cy="18" r="4"/><path d="M8 12V38M32 22C32 34 8 30 8 38"/></g>
+            <g transform="translate(300 170)"><circle r="12" stroke-width="5" stroke-dasharray="4.7 4.7"/><circle r="6"/></g>
+            <g transform="translate(410 200)"><rect width="16" height="16" rx="4"/><rect x="38" width="16" height="16" rx="4"/><rect x="76" width="16" height="16" rx="4"/><path d="M18 8H36M56 8H74M32 4l4 4-4 4M70 4l4 4-4 4"/></g>
+            <path transform="translate(40 300)" d="M0 8a18 6 0 0 1 36 0v22a18 6 0 0 1-36 0zM0 8a18 6 0 0 0 36 0M0 19a18 6 0 0 0 36 0"/>
+            <path d="M82 66C130 70 190 56 228 52M276 56C320 60 360 50 402 52M110 205C170 230 250 210 290 190M60 296C70 250 80 215 100 208" stroke-dasharray="3 7"/>
+          </g>
+          <g class="tx">
+            <text x="118" y="112">terraform apply</text>
+            <text x="338" y="118">aws s3 sync .</text>
+            <text x="330" y="300">kubectl get pods</text>
+            <text x="40" y="410">docker build -t app .</text>
+            <text x="290" y="412">git push origin main</text>
+            <text x="190" y="322" font-size="38" font-family="Georgia,serif">λ</text>
+          </g>
+        </pattern>
+      </defs>
+      <rect width="100%" height="100%" fill="url(#devops)"/>
+    </svg>
+  </div>
+  <div id="bar"></div>
+
+  <div class="wrap">
+    <nav class="glass" aria-label="Main navigation">
+      <strong class="brand">Mahi Priya<span>.</span></strong>
+
+      <span class="nav-links">
+        <a href="#about">About</a>
+        <a href="#work">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#certs">Certificates</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </span>
+
+      <div class="themes" role="group" aria-label="Colour theme">
+        <button type="button" data-theme-set="navy" aria-pressed="true"><i style="background:#2f4aa8"></i>Navy</button>
+        <button type="button" data-theme-set="dark" aria-pressed="false"><i style="background:#1b1e2b"></i>Dark</button>
+        <button type="button" data-theme-set="pastel" aria-pressed="false"><i style="background:#f0b8d4"></i>Pastel</button>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <header>
+      <div class="hero-content">
+        <span class="eyebrow"><span class="status-dot"></span> CLOUD & DEVOPS ENTHUSIAST</span>
+
+        <h1>Mahi Priya Boppudi</h1>
+
+        <h2 class="hero-subtitle">Building, automating & connecting the cloud.</h2>
+
+        <p>
+          Cloud and DevOps enthusiast studying Computer Science Engineering.
+          I build with AWS serverless tools, Kubernetes, observability and
+          Python automation. Open to internships, full-time roles and
+          freelance work.
+        </p>
+
+        <div class="row hero-actions">
+          <a class="btn main mag burst" href="#work">Explore my projects <span>↗</span></a>
+          <a class="btn contact-btn mag burst" href="#contact">Contact me <span>↗</span></a>
+        </div>
+      </div>
+
+      <div class="scene" id="scene">
+        <div class="profile-orbit orbit-one"></div>
+        <div class="profile-orbit orbit-two"></div>
+
+        <div class="profile-frame">
+          <img class="me" src="assets/images/profile.jpeg" alt="Mahi Priya Boppudi">
+        </div>
+
+        <span class="fl glass">☁️ AWS</span>
+        <span class="fl glass">⚙️ DevOps</span>
+        <span class="fl glass">☸️ Kubernetes</span>
+
+        <span class="scene-label glass"><span class="status-dot"></span> Building in the cloud</span>
+      </div>
+    </header>
+
+    <div class="marq" aria-hidden="true">
+      <div>
+        <span class="glass">AWS</span><span class="glass">Terraform</span><span class="glass">Docker</span>
+        <span class="glass">Kubernetes</span><span class="glass">GitHub Actions</span><span class="glass">Python</span>
+        <span class="glass">Linux</span><span class="glass">Prometheus</span><span class="glass">CloudWatch</span>
+        <span class="glass">Lambda</span>
+        <span class="glass">AWS</span><span class="glass">Terraform</span><span class="glass">Docker</span>
+        <span class="glass">Kubernetes</span><span class="glass">GitHub Actions</span><span class="glass">Python</span>
+        <span class="glass">Linux</span><span class="glass">Prometheus</span><span class="glass">CloudWatch</span>
+        <span class="glass">Lambda</span>
+      </div>
+    </div>
+
+    <!-- 1. Who am I? -->
+    <section id="about" class="rv">
+      <div class="section-heading">
+        <span class="eyebrow">01 · ABOUT ME</span>
+        <h2>Who am I?</h2>
+      </div>
+
+      <div class="about">
+        <div class="glass about-text">
+          <p>
+            I'm Mahi Priya, a B.Tech Computer Science Engineering student at
+            Parul University with a strong interest in Cloud Engineering and DevOps.
+          </p>
+          <p>
+            I have hands-on experience with AWS serverless development, DevOps
+            tooling, Kubernetes, observability and Python automation. I enjoy
+            building cloud-native applications and have contributed
+            production-oriented features across AWS, GCP and Azure in an
+            open-source project.
+          </p>
+          <p>
+            I'm especially interested in CI/CD, scalable infrastructure and
+            systems that can recover on their own.
+          </p>
+        </div>
+
+        <ul class="glass about-facts">
+          <li><span>Studying</span>B.Tech in Computer Science Engineering</li>
+          <li><span>University</span>Parul University, Vadodara, Gujarat</li>
+          <li><span>Focus</span>Cloud Engineering, DevOps, CI/CD</li>
+          <li><span>Open to</span>Internships, full-time roles and freelance work</li>
+        </ul>
+      </div>
+
+      <div class="stats">
+        <div class="glass"><b>3</b>projects and contributions</div>
+        <div class="glass"><b>34+</b>automated tests behind my EPL work</div>
+        <div class="glass"><b>5</b>certifications</div>
+      </div>
+    </section>
+
+    <!-- 2. Projects -->
+    <section id="work" class="rv">
+      <div class="section-heading">
+        <span class="eyebrow">02 · WHAT I'VE BEEN BUILDING</span>
+        <h2>My projects</h2>
+        <p>Each project includes its architecture, so you can see how the parts connect.</p>
+      </div>
+      <div id="grid"></div>
+    </section>
+
+    <!-- 3. Skills -->
+    <section id="skills" class="rv">
+      <div class="section-heading">
+        <span class="eyebrow">03 · MY TECH STACK</span>
+        <h2>Skills</h2>
+        <p>Tools and technologies I use and continue to learn.</p>
+      </div>
+
+      <div class="bento">
+        <div class="glass tile">
+          <h3>☁️ Cloud</h3>
+          <div class="row chips">
+            <span class="glass">EC2</span><span class="glass">S3</span>
+            <span class="glass">Lambda</span><span class="glass">API Gateway</span>
+            <span class="glass">DynamoDB</span><span class="glass">IAM</span>
+            <span class="glass">VPC</span><span class="glass">CloudWatch</span>
+            <span class="glass">CloudTrail</span><span class="glass">RDS</span>
+            <span class="glass">Auto Scaling</span><span class="glass">Elastic Beanstalk</span>
+          </div>
+        </div>
+
+        <div class="glass tile">
+          <h3>🔁 DevOps and CI/CD</h3>
+          <div class="row chips">
+            <span class="glass">Git</span><span class="glass">GitHub</span>
+            <span class="glass">Linux</span><span class="glass">AWS CodePipeline</span>
+            <span class="glass">GitHub Actions (fundamentals)</span>
+          </div>
+        </div>
+
+        <div class="glass tile">
+          <h3>💻 Programming</h3>
+          <div class="row chips">
+            <span class="glass">Python</span><span class="glass">Java</span>
+            <span class="glass">SQL</span><span class="glass">Bash</span>
+          </div>
+        </div>
+
+        <div class="glass tile">
+          <h3>📈 Monitoring</h3>
+          <div class="row chips">
+            <span class="glass">CloudWatch</span><span class="glass">CloudTrail</span>
+            <span class="glass">EventBridge</span><span class="glass">Prometheus (fundamentals)</span>
+          </div>
+        </div>
+
+        <div class="glass tile">
+          <h3>📦 Containers</h3>
+          <div class="row chips">
+            <span class="glass">Docker (basic)</span>
+          </div>
+        </div>
+
+        <div class="glass tile">
+          <h3>🧩 Concepts</h3>
+          <div class="row chips">
+            <span class="glass">Version control</span><span class="glass">Pull requests</span>
+            <span class="glass">Code reviews</span><span class="glass">REST APIs</span>
+            <span class="glass">Serverless</span><span class="glass">IAM</span>
+            <span class="glass">OOP</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Certifications -->
+    <section id="certs" class="rv">
+      <div class="section-heading">
+        <span class="eyebrow">04 · MILESTONES</span>
+        <h2>Certifications</h2>
+      </div>
+
+      <ul class="list certs">
+        <li class="glass">GitHub Foundations (GH-900), GitHub</li>
+        <li class="glass">
+          Computer Networks and Internet Protocol, NPTEL.
+          <a href="https://drive.google.com/file/d/1S-KnCwH8xT4tQA3ixEe9HGNsWBrtngqp/view" target="_blank" rel="noopener">View certificate ↗</a>
+        </li>
+        <li class="glass">
+          AWS Academy Cloud Foundations, AWS.
+          <a href="https://www.credly.com/badges/04fdb9b1-b8c0-4cc2-8b97-d4d8cee809be" target="_blank" rel="noopener">View certificate ↗</a>
+        </li>
+        <li class="glass">
+          CS50P: Introduction to Programming with Python, HarvardX.
+          <a href="https://drive.google.com/file/d/1KsRkaAW8blN2atAfm0rWOJDmjQiIFkjp/view" target="_blank" rel="noopener">View certificate ↗</a>
+        </li>
+        <li class="glass">
+          Fundamentals of Artificial Intelligence, IBM.
+          <a href="https://www.credly.com/badges/cedb7eb4-986f-4bc9-b41b-41bf6aaac48f/public_url" target="_blank" rel="noopener">View certificate ↗</a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 5. Education railway -->
+    <section id="education" class="rv">
+      <div class="section-heading">
+        <span class="eyebrow">05 · MY JOURNEY</span>
+        <h2>Education</h2>
+        <p>My learning journey as a railway line. Click a station board and the train will take you there.</p>
+      </div>
+
+      <div class="rail">
+        <div class="track"></div>
+
+        <div class="train" aria-hidden="true">
+          <span class="loco">
+            <svg viewBox="0 0 150 56">
+              <rect x="2" y="14" width="62" height="30" rx="5" fill="var(--tr1)"/>
+              <rect x="2" y="34" width="62" height="4" fill="var(--tr2)"/>
+              <g fill="#cfe6ff"><rect x="9" y="20" width="9" height="9" rx="2"/><rect x="22" y="20" width="9" height="9" rx="2"/><rect x="35" y="20" width="9" height="9" rx="2"/><rect x="48" y="20" width="9" height="9" rx="2"/></g>
+              <rect x="64" y="35" width="7" height="3" fill="#222"/>
+              <rect x="71" y="10" width="24" height="34" rx="4" fill="var(--tr1)"/>
+              <rect x="68" y="7" width="30" height="5" rx="2" fill="#222"/>
+              <rect x="76" y="17" width="12" height="11" rx="2" fill="#cfe6ff"/>
+              <rect x="95" y="20" width="43" height="24" rx="8" fill="var(--tr1)"/>
+              <rect x="95" y="34" width="43" height="4" fill="var(--tr2)"/>
+              <rect x="104" y="14" width="12" height="7" rx="3.5" fill="#222"/>
+              <path d="M124 20V10h7v10z" fill="#222"/>
+              <rect x="122" y="6" width="11" height="5" rx="2.5" fill="#222"/>
+              <circle cx="138" cy="30" r="3.2" fill="#ffe27a"/>
+              <path d="M138 44l10 8h-10z" fill="#222"/>
+              <g fill="#171a2b" stroke="#cfd6f5" stroke-width="1.2"><circle cx="16" cy="47" r="5.5"/><circle cx="50" cy="47" r="5.5"/><circle cx="82" cy="46" r="7"/><circle cx="106" cy="46" r="7"/><circle cx="128" cy="47" r="5.5"/></g>
+              <path d="M82 46H106" stroke="#cfd6f5" stroke-width="1.6"/>
+            </svg>
+            <span class="smoke"><i></i><i></i><i></i><i></i></span>
+          </span>
+        </div>
+
+        <button type="button" class="station s1" data-x="17">
+          <span class="plat"></span><span class="post"></span>
+          <span class="board"><b>10TH GRADE</b><small>Bethany Convent School</small></span>
+          <span class="tip glass">
+            <strong>Bethany Convent School</strong>
+            <span>Odisha, India</span>
+            <span>10th grade · 87%</span>
+            <span>Mar 2009 – Jun 2021</span>
+          </span>
+        </button>
+
+        <button type="button" class="station s2" data-x="50">
+          <span class="plat"></span><span class="post"></span>
+          <span class="board"><b>12TH GRADE</b><small>Narayana Junior College</small></span>
+          <span class="tip glass">
+            <strong>Narayana Junior College</strong>
+            <span>Andhra Pradesh, India</span>
+            <span>12th grade · 80%</span>
+            <span>Jul 2021 – Apr 2023</span>
+          </span>
+        </button>
+
+        <button type="button" class="station s3" data-x="83">
+          <span class="plat"></span><span class="post"></span>
+          <span class="board"><b>B.TECH</b><small>Parul University</small></span>
+          <span class="tip glass">
+            <strong>Parul University</strong>
+            <span>Vadodara, Gujarat</span>
+            <span>B.Tech in Computer Science Engineering</span>
+            <span>CGPA 7.40 · Jul 2023 – Present</span>
+          </span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 6. Let's build something -->
+    <section id="contact" class="rv">
+      <div class="end glass">
+        <span class="eyebrow">HAVE A PROJECT OR OPPORTUNITY?</span>
+        <h2>Let's build something <span>great.</span></h2>
+        <p>
+          I'm open to internships, full-time roles and freelance projects.
+          Have an opportunity or an idea? Let's connect.
+        </p>
+
+        <div class="row">
+          <button class="btn contact-btn mag burst" id="copy" type="button">
+            Copy email address <span>↗</span>
+          </button>
+          <a class="btn line mag" href="mailto:mahipriya1908@gmail.com">Send an email</a>
+        </div>
+
+        <p id="said" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- 7. Connect with me (separate section) -->
+    <section id="connect" class="rv">
+      <div class="section-heading">
+        <span class="eyebrow">FIND ME ONLINE</span>
+        <h2>Connect with me</h2>
+      </div>
+      <div class="soc-grid"></div>
+    </section>
+
+    <footer>
+      <span>Designed & built by <strong>Mahi Priya Boppudi</strong></span>
+      <span>Cloud • DevOps • Automation</span>
+      <span>© 2026</span>
+    </footer>
+  </div>
+
+  <dialog id="dlg" aria-labelledby="dt"></dialog>
+  <script src="js/script.js" defer></script>
+</body>
+</html>
