@@ -388,24 +388,20 @@ if (fine && !calm) {
       `perspective(900px) rotateY(${(event.clientX / innerWidth - .5) * 7}deg) rotateX(${(.5 - event.clientY / innerHeight) * 5}deg)`;
   });
 
-  // Sparkle trail: small stars appear as the mouse moves, then drift down and fade
+  // Sparkle trail: lots of small stars appear as the mouse moves, then drift down and fade
   let lastX = -99;
   let lastY = -99;
+  let alive = 0;
 
-  addEventListener('pointermove', event => {
-    if (event.pointerType !== 'mouse') return;
-
-    const dx = event.clientX - lastX;
-    const dy = event.clientY - lastY;
-    if (dx * dx + dy * dy < 420) return;
-
-    lastX = event.clientX;
-    lastY = event.clientY;
+  const spark = (x, y, size) => {
+    if (alive > 160) return;
+    alive++;
 
     const star = document.createElement('i');
     star.className = 'trail';
-    star.style.left = lastX + 'px';
-    star.style.top = lastY + 'px';
+    star.style.left = x + 'px';
+    star.style.top = y + 'px';
+    star.style.width = star.style.height = size + 'px';
     star.style.background = `var(--${'abcd'[Math.floor(Math.random() * 4)]})`;
     document.body.append(star);
 
@@ -414,11 +410,30 @@ if (fine && !calm) {
         { opacity: .95, transform: 'translate(-50%, -50%) scale(1) rotate(0deg)' },
         {
           opacity: 0,
-          transform: `translate(calc(-50% + ${(Math.random() - .5) * 26}px), calc(-50% + ${14 + Math.random() * 18}px)) scale(.2) rotate(90deg)`
+          transform: `translate(calc(-50% + ${(Math.random() - .5) * 34}px), calc(-50% + ${12 + Math.random() * 26}px)) scale(.2) rotate(${Math.random() > .5 ? 120 : -120}deg)`
         }
       ],
-      { duration: 850, easing: 'ease-out' }
-    ).onfinish = () => star.remove();
+      { duration: 700 + Math.random() * 500, easing: 'ease-out' }
+    ).onfinish = () => {
+      alive--;
+      star.remove();
+    };
+  };
+
+  addEventListener('pointermove', event => {
+    if (event.pointerType !== 'mouse') return;
+
+    const dx = event.clientX - lastX;
+    const dy = event.clientY - lastY;
+    if (dx * dx + dy * dy < 64) return;
+
+    lastX = event.clientX;
+    lastY = event.clientY;
+
+    // Three stars per step, with different sizes and positions
+    spark(lastX, lastY, 8 + Math.random() * 8);
+    spark(lastX + (Math.random() - .5) * 26, lastY + (Math.random() - .5) * 26, 5 + Math.random() * 6);
+    spark(lastX + (Math.random() - .5) * 40, lastY + (Math.random() - .5) * 40, 4 + Math.random() * 5);
   });
 
   document.querySelectorAll('.mag, .card').forEach(element => {
@@ -500,13 +515,14 @@ function arrive(index) {
 }
 
 function ride(index) {
-  clearTimeout(rideTimer);
-  stations.forEach(station => station.classList.remove('open'));
-
+  // Already there, or already riding there: don't restart or interrupt the ride
   if (index === here) {
-    arrive(index);
+    if (!rail.classList.contains('moving')) arrive(index);
     return;
   }
+
+  clearTimeout(rideTimer);
+  stations.forEach(station => station.classList.remove('open'));
 
   train.classList.toggle('back', index < here);
   here = index;
@@ -522,12 +538,12 @@ function ride(index) {
 }
 
 stations.forEach((station, index) => {
-  // Mouse: the train rides over as soon as the cursor touches a station board
-  station.addEventListener('pointerenter', event => {
-    if (event.pointerType === 'mouse') ride(index);
-  });
+  // Mouse: the train rides over as soon as the cursor touches the yellow board
+  station.addEventListener('mouseenter', () => ride(index));
 
-  // Touch and keyboard: tap or press Enter on a station
+  // Touch and keyboard: tap or press Enter on a station (also keyboard focus)
+  station.addEventListener('focus', () => ride(index));
+
   station.addEventListener('click', event => {
     event.stopPropagation();
     ride(index);

@@ -140,7 +140,7 @@ h1 {
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  animation: nameGradient 20s ease-in-out infinite alternate;
+  animation: nameGradient 12s ease-in-out infinite alternate;
   padding-bottom: .08em;
 }
 
@@ -363,7 +363,7 @@ header p { margin: 18px 0 28px; font-size: 1.02rem; }
   background: linear-gradient(135deg, var(--ha), var(--hb), var(--hc), var(--ha));
   background-size: 300% 300%;
   box-shadow: 0 0 55px color-mix(in srgb, var(--a) 22%, transparent);
-  animation: frameDrift 18s ease-in-out infinite alternate, frameGlow 10s ease-in-out infinite;
+  animation: frameDrift 11s ease-in-out infinite alternate, frameGlow 10s ease-in-out infinite;
 }
 
 @keyframes frameDrift {
