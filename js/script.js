@@ -517,12 +517,16 @@ function arrive(index) {
 function ride(index) {
   // Already there, or already riding there: don't restart or interrupt the ride
   if (index === here) {
+    stations[index].classList.add('open');
     if (!rail.classList.contains('moving')) arrive(index);
     return;
   }
 
   clearTimeout(rideTimer);
   stations.forEach(station => station.classList.remove('open'));
+
+  // The black info card shows straight away while the train rides over
+  stations[index].classList.add('open');
 
   train.classList.toggle('back', index < here);
   here = index;
@@ -551,6 +555,11 @@ stations.forEach((station, index) => {
 });
 
 addEventListener('click', () => {
+  stations.forEach(station => station.classList.remove('open'));
+});
+
+// Hide the info card when the mouse leaves the railway area
+rail.addEventListener('mouseleave', () => {
   stations.forEach(station => station.classList.remove('open'));
 });
 
