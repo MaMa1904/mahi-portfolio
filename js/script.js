@@ -168,13 +168,13 @@ const P = [
         { f: 'iam', t: 'lam' }
       ]
     },
-    url: 'https://github.com/MaMa1904/fun-facts',
+    url: 'https://github.com/MaMa1904/Fun-Facts',
     link: 'View project on GitHub',
     showProjectLink: true
   },
   {
     name: 'EPL: open source contribution',
-    tag: 'Python, Kubernetes, multi-cloud',
+    tag: 'Merged PR · Python, Kubernetes, multi-cloud',
     text: 'For the English Programming Language project, I built a Kubernetes manifest generator, added deployment commands for AWS, GCP and Azure, added health and Prometheus metrics endpoints, fixed a Python 3.13 issue and strengthened reliability with 34+ automated tests.',
     arch: {
       label: 'EPL contribution: a manifest generator deploys to AWS, GCP and Azure, and the services expose health and Prometheus metrics endpoints.',
@@ -202,7 +202,7 @@ const P = [
       ]
     },
     url: 'https://github.com/abneeshsingh21/EPL/pull/17',
-    link: 'View pull request #17',
+    link: 'View merged pull request #17',
     showProjectLink: true
   }
 ];
@@ -518,10 +518,16 @@ function ride(index) {
   }
 
   rail.classList.add('moving');
-  rideTimer = setTimeout(() => arrive(index), 2100);
+  rideTimer = setTimeout(() => arrive(index), 4100);
 }
 
 stations.forEach((station, index) => {
+  // Mouse: the train rides over as soon as the cursor touches a station board
+  station.addEventListener('pointerenter', event => {
+    if (event.pointerType === 'mouse') ride(index);
+  });
+
+  // Touch and keyboard: tap or press Enter on a station
   station.addEventListener('click', event => {
     event.stopPropagation();
     ride(index);
@@ -531,6 +537,19 @@ stations.forEach((station, index) => {
 addEventListener('click', () => {
   stations.forEach(station => station.classList.remove('open'));
 });
+
+/* ---------- Mobile menu ---------- */
+const navBar = $('nav');
+const menuButton = $('.menu-btn');
+
+function setMenu(open) {
+  navBar.classList.toggle('open', open);
+  menuButton.setAttribute('aria-expanded', String(open));
+  menuButton.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+}
+
+menuButton.addEventListener('click', () => setMenu(!navBar.classList.contains('open')));
+document.querySelectorAll('.nav-links a').forEach(link => link.addEventListener('click', () => setMenu(false)));
 
 /* ---------- Copy email ---------- */
 $('#copy').onclick = async () => {

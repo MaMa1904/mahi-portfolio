@@ -59,10 +59,12 @@
       </span>
 
       <div class="themes" role="group" aria-label="Colour theme">
-        <button type="button" data-theme-set="navy" aria-pressed="true"><i style="background:#2f4aa8"></i>Navy</button>
-        <button type="button" data-theme-set="dark" aria-pressed="false"><i style="background:#1b1e2b"></i>Dark</button>
-        <button type="button" data-theme-set="pastel" aria-pressed="false"><i style="background:#f0b8d4"></i>Pastel</button>
+        <button type="button" data-theme-set="navy" aria-label="Navy theme" aria-pressed="true"><i style="background:#2f4aa8"></i><span class="lb">Navy</span></button>
+        <button type="button" data-theme-set="dark" aria-label="Dark theme" aria-pressed="false"><i style="background:#1b1e2b"></i><span class="lb">Dark</span></button>
+        <button type="button" data-theme-set="pastel" aria-label="Pastel theme" aria-pressed="false"><i style="background:#f0b8d4"></i><span class="lb">Pastel</span></button>
       </div>
+
+      <button type="button" class="menu-btn" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </nav>
 
     <!-- Hero -->
@@ -84,6 +86,7 @@
         <div class="row hero-actions">
           <a class="btn main mag burst" href="#work">Explore my projects <span>↗</span></a>
           <a class="btn contact-btn mag burst" href="#contact">Contact me <span>↗</span></a>
+          <a class="btn line mag" href="assets/resume/Mahi_Priya_Boppudi_Resume.pdf" target="_blank" rel="noopener">View resume</a>
         </div>
       </div>
 
@@ -240,7 +243,10 @@
       </div>
 
       <ul class="list certs">
-        <li class="glass">GitHub Foundations (GH-900), GitHub</li>
+        <li class="glass">
+          GitHub Foundations (GH-900), GitHub.
+          <a href="https://learn.microsoft.com/api/credentials/share/en-us/CocoMing-7611/B6618F25C65CB7AE?sharingId" target="_blank" rel="noopener">View certificate ↗</a>
+        </li>
         <li class="glass">
           Computer Networks and Internet Protocol, NPTEL.
           <a href="https://drive.google.com/file/d/1S-KnCwH8xT4tQA3ixEe9HGNsWBrtngqp/view" target="_blank" rel="noopener">View certificate ↗</a>
@@ -265,7 +271,7 @@
       <div class="section-heading">
         <span class="eyebrow">05 · MY JOURNEY</span>
         <h2>Education</h2>
-        <p>My learning journey as a railway line. Click a station board and the train will take you there.</p>
+        <p>My learning journey as a railway line. Move your cursor over a station board (or tap it on a phone) and the train will ride there.</p>
       </div>
 
       <div class="rail">
@@ -345,6 +351,7 @@
             Copy email address <span>↗</span>
           </button>
           <a class="btn line mag" href="mailto:mahipriya1908@gmail.com">Send an email</a>
+          <a class="btn line mag" href="assets/resume/Mahi_Priya_Boppudi_Resume.pdf" download>Download resume</a>
         </div>
 
         <p id="said" role="status" aria-live="polite"></p>
